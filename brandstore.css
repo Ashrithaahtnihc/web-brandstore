@@ -7,7 +7,7 @@ body{
     /* border: 2px solid red; */
     height: 673px;
     width: 1520px;
-    background-image: url(./main\ img.jpg);
+    background-image: url(./Assests/main\ img.jpg);
     background-size: 1530px;
 }
 nav{
@@ -60,15 +60,15 @@ nav{
     margin-top: 18px;
 }
 #e9{
-    background-image: url(./img\ 2.jpg);
+    background-image: url(./Assests/img\ 2.jpg);
     background-size: 255px 330px;
 }
 #e10{
-    background-image: url(./img\ 3.jpg);
+    background-image: url(./Assests/img\ 3.jpg);
     background-size: 300px 330px;
 }
 #e11{
-    background-image: url(./img\ 4.jpg);
+    background-image: url(./Assests/img\ 4.jpg);
     background-size: 260px 330px;
 }
 .e2{
@@ -193,7 +193,7 @@ nav{
 #aside{
     /* border: 2px solid palevioletred; */
     height: 350px;
-    background-image: url(./img\ 15.jpg);
+    background-image: url(./Assests/img\ 15.jpg);
     background-size: 1100px 550px;
     margin-top: 55px;
 }
